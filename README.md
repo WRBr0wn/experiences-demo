@@ -4,6 +4,8 @@ A demo of Experiences, an app for keeping track of shows, games, places, events,
 
 Live: https://wrbr0wn.github.io/experiences-demo/
 
+Project page: https://wrbr0wn.github.io/experiences.html
+
 This repository holds only the built output. The source is private.
 
 The demo's data is invented. Artists, teams, and venues are real and public; the events, notes, captions, and trips are made up. Nothing you change is saved, and a reload starts over.
